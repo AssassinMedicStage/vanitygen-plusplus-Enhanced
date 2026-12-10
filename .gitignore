@@ -1,0 +1,16 @@
+build/
+out/
+*.user
+CMakeUserPresets.json
+.win32.vcxproj*
+
+# Runtime artefacts
+results/
+runs/
+*.chk
+*.log
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
