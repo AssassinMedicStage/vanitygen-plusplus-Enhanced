@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <rect width="960" height="580" rx="12" fill="#0f0c07"/>
+  <rect x="0.5" y="0.5" width="959" height="579" rx="12" fill="none" stroke="#33260f"/>
+  <rect width="960" height="42" rx="12" fill="#181208"/>
+  <rect y="30" width="960" height="12" fill="#181208"/>
+  <circle cx="22" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="66" cy="21" r="6" fill="#28c840"/>
+  <text x="96" y="27" fill="#a08a63" font-size="13">Export — results and verification</text>
+  <rect x="24" y="66" width="912" height="490" rx="10" fill="#16110a" stroke="#33260f"/>
+  <text x="48" y="102" fill="#fde9c4" font-size="19" font-weight="700">Export &amp; verify</text>
+  <text x="48" y="124" fill="#7a6746" font-size="12">Keys never leave the machine unless you export them. Every result is re-derived and checked before export.</text>
+  <rect x="48" y="146" width="430" height="180" rx="9" fill="#0c0904" stroke="#33260f"/>
+  <text x="66" y="172" fill="#7a6746" font-size="10.5" font-weight="700" letter-spacing="1.2">FORMAT</text>
+  <g font-size="12" fill="#c9b391">
+    <rect x="66" y="184" width="394" height="32" rx="7" fill="#2a1e0d" stroke="#5c4218"/>
+    <text x="80" y="205">CSV (address, privkey, WIF, pattern)</text>
+    <rect x="66" y="222" width="394" height="32" rx="7" fill="#1a1408" stroke="#33260f"/>
+    <text x="80" y="243">Electrum wallet import (JSON)</text>
+    <rect x="66" y="260" width="394" height="32" rx="7" fill="#1a1408" stroke="#33260f"/>
+    <text x="80" y="281">Watch-only (addresses only)</text>
+  </g>
+  <text x="66" y="314" fill="#a08a63" font-size="11">Default: CSV + watch-only file, no plaintext keys</text>
+  <rect x="492" y="146" width="420" height="180" rx="9" fill="#0c0904" stroke="#33260f"/>
+  <text x="510" y="172" fill="#7a6746" font-size="10.5" font-weight="700" letter-spacing="1.2">VERIFICATION</text>
+  <g font-size="12" fill="#c9b391">
+    <text x="510" y="198">● Re-derive each address from its key</text>
+    <text x="510" y="222">● Match against the pattern</text>
+    <text x="510" y="246">● Optional: query a public node for balance/seen state</text>
+  </g>
+  <rect x="510" y="266" width="150" height="30" rx="7" fill="#241809" stroke="#5c4218"/>
+  <text x="528" y="286" fill="#fbbf24" font-size="11.5">Verify now</text>
+  <text x="676" y="286" fill="#5cf08b" font-size="11">2 / 2 valid</text>
+  <g font-size="12">
+    <rect x="48" y="340" width="864" height="56" rx="9" fill="#1a1408" stroke="#33260f"/>
+    <text x="66" y="362" fill="#fde9c4" font-size="12.5" font-weight="600">1BossK7q…9fTa</text>
+    <text x="66" y="382" fill="#7a6746" font-size="11">compressed · matched “1Boss” · verified · exported 12:44</text>
+    <rect x="820" y="356" width="72" height="24" rx="6" fill="#2a1e0d"/>
+    <text x="836" y="372" fill="#fbbf24" font-size="11">Copy</text>
+    <rect x="48" y="404" width="864" height="56" rx="9" fill="#1a1408" stroke="#33260f"/>
+    <text x="66" y="426" fill="#fde9c4" font-size="12.5" font-weight="600">1BossZx4…Lp8e</text>
+    <text x="66" y="446" fill="#7a6746" font-size="11">compressed · matched “1Boss” · verified · exported 12:44</text>
+    <rect x="820" y="420" width="72" height="24" rx="6" fill="#2a1e0d"/>
+    <text x="836" y="436" fill="#fbbf24" font-size="11">Copy</text>
+  </g>
+  <rect x="48" y="474" width="864" height="66" rx="9" fill="#1c1206" stroke="#5c4218"/>
+  <text x="66" y="496" fill="#fbbf24" font-size="12" font-weight="600">Backup habit</text>
+  <text x="66" y="516" fill="#c9b391" font-size="11.5">Vanity keys are single-address keys: store the CSV in two places and sweep to a hardware wallet for amounts that matter.</text>
+  <text x="66" y="532" fill="#7a6746" font-size="10.5">BIP-38 encryption available on export (passphrase not stored).</text>
+</svg>
