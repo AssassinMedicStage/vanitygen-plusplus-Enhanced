@@ -1,0 +1,29 @@
+name: Chain request
+description: Ask for support of another cryptocurrency
+title: "[Chain] "
+labels: ["chain-support"]
+body:
+  - type: input
+    id: chain
+    attributes:
+      label: Chain name + ticker
+    validations:
+      required: true
+  - type: input
+    id: encoding
+    attributes:
+      label: Address version byte / encoding
+      description: Base58 version, bech32 HRP, or hex format
+    validations:
+      required: true
+  - type: input
+    id: vector
+    attributes:
+      label: Known address ↔ key test vector
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything unusual about the format?
+      description: Checksums, case rules, special prefixes.
