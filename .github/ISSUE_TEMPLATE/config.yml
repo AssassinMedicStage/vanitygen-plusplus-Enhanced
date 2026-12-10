@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: General help
+    url: https://github.com/OWNER/vanitygen-plusplus-Enhanced/discussions
+    about: Difficulty questions, key storage, "is this rate normal".
+  - name: Upstream vanitygen-plusplus
+    url: https://github.com/10gic/vanitygen-plusplus/issues
+    about: Kernel bugs that reproduce on vanilla 0.2.1.
