@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <rect width="960" height="580" rx="12" fill="#0f0c07"/>
+  <rect x="0.5" y="0.5" width="959" height="579" rx="12" fill="none" stroke="#33260f"/>
+  <rect width="960" height="42" rx="12" fill="#181208"/>
+  <rect y="30" width="960" height="12" fill="#181208"/>
+  <circle cx="22" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="66" cy="21" r="6" fill="#28c840"/>
+  <text x="96" y="27" fill="#a08a63" font-size="13">Settings — Device scheduler</text>
+  <rect x="24" y="66" width="912" height="490" rx="10" fill="#16110a" stroke="#33260f"/>
+  <text x="48" y="102" fill="#fde9c4" font-size="19" font-weight="700">Device scheduler</text>
+  <text x="48" y="124" fill="#7a6746" font-size="12">GPU hashes fastest, CPU keeps the queue fed. Defaults are tuned conservatively; disable GPU on integrated graphics.</text>
+  <g font-size="12">
+    <rect x="48" y="146" width="864" height="70" rx="9" fill="#1a1408" stroke="#33260f"/>
+    <rect x="64" y="160" width="30" height="30" rx="8" fill="#3d2b0e"/>
+    <text x="72" y="181" fill="#fbbf24" font-size="13" font-weight="700">G</text>
+    <text x="108" y="171" fill="#fde9c4" font-size="13" font-weight="600">RTX 4070 — platform 0, device 0</text>
+    <text x="108" y="191" fill="#7a6746" font-size="11">25.0 Mkeys/s solo · OpenCL 3.0 · 12 GB</text>
+    <rect x="820" y="166" width="34" height="20" rx="10" fill="#f59e0b"/>
+    <circle cx="844" cy="176" r="7" fill="#fff7e6"/>
+    <rect x="860" y="166" width="34" height="20" rx="10" fill="#3d2b0e"/>
+    <circle cx="868" cy="176" r="7" fill="#a08a63"/>
+    <rect x="48" y="226" width="864" height="70" rx="9" fill="#1a1408" stroke="#33260f"/>
+    <text x="72" y="261" fill="#fbbf24" font-size="13" font-weight="700">C</text>
+    <text x="108" y="251" fill="#fde9c4" font-size="13" font-weight="600">CPU workers</text>
+    <text x="108" y="271" fill="#7a6746" font-size="11">6 of 16 threads · 0.9 Mkeys/s per thread</text>
+    <rect x="820" y="246" width="34" height="20" rx="10" fill="#f59e0b"/>
+    <circle cx="844" cy="256" r="7" fill="#fff7e6"/>
+  </g>
+  <text x="48" y="330" fill="#7a6746" font-size="10.5" font-weight="700" letter-spacing="1.2">BALANCE</text>
+  <rect x="48" y="342" width="560" height="12" rx="6" fill="#241809"/>
+  <rect x="48" y="342" width="392" height="12" rx="6" fill="#f59e0b"/>
+  <circle cx="440" cy="348" r="9" fill="#fff7e6"/>
+  <text x="48" y="376" fill="#a08a63" font-size="11.5">70 % GPU / 30 % CPU · 71 % utilisation target</text>
+  <rect x="48" y="396" width="420" height="112" rx="9" fill="#0c0904" stroke="#33260f"/>
+  <text x="66" y="420" fill="#7a6746" font-size="10.5" font-weight="700" letter-spacing="1.2">SAFETY</text>
+  <g font-size="12" fill="#c9b391">
+    <text x="66" y="444">● Pause GPU when a game is fullscreen</text>
+    <text x="66" y="466">● Cap GPU temp flag at 83 °C</text>
+    <text x="66" y="488">● Checkpoint every 5 min (resume-safe)</text>
+  </g>
+  <rect x="492" y="396" width="420" height="112" rx="9" fill="#0c0904" stroke="#33260f"/>
+  <text x="510" y="420" fill="#7a6746" font-size="10.5" font-weight="700" letter-spacing="1.2">BENCHMARK</text>
+  <text x="510" y="446" fill="#fde9c4" font-size="12">Expected: 41 s for difficulty 1e6</text>
+  <text x="510" y="468" fill="#5cf08b" font-size="12">Measured: 38 s · 25.4 Mkeys/s</text>
+  <text x="510" y="490" fill="#a08a63" font-size="11">Benchmark runs 60 s, no keys written</text>
+  <rect x="48" y="524" width="140" height="26" rx="6" fill="#241809" stroke="#5c4218"/>
+  <text x="70" y="541" fill="#fbbf24" font-size="11.5">Run benchmark</text>
+  <text x="760" y="541" fill="#7a6746" font-size="11">Config saved on change</text>
+</svg>
