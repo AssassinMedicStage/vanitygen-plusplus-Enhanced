@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1204"/>
+      <stop offset="0.5" stop-color="#241809"/>
+      <stop offset="1" stop-color="#120c03"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#ef4444"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.28" r="0.55">
+      <stop offset="0" stop-color="#f59e0b" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#glow)"/>
+  <g stroke="#3a2a12" opacity="0.7">
+    <path d="M0 86H1280M0 172H1280M0 258H1280"/>
+    <path d="M190 0V320M480 0V320M770 0V320M1060 0V320"/>
+  </g>
+  <g transform="translate(80 100)">
+    <rect width="72" height="72" rx="18" fill="url(#accent)"/>
+    <circle cx="36" cy="36" r="17" fill="none" stroke="#fff" stroke-width="3"/>
+    <path d="M25 36h22M36 25v22" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M22 55l8-8M50 17l-8 8" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="176" y="140" fill="#fff8eb" font-size="50" font-weight="800" letter-spacing="-1">Vanitygen++</text>
+  <text x="178" y="186" fill="#fbbf24" font-size="30" font-weight="700">ENHANCED</text>
+  <text x="178" y="228" fill="#c9b391" font-size="21">100+ chains, CPU + GPU batching, offline signing — vanity addresses without a thesis.</text>
+  <g transform="translate(1000 110)">
+    <rect width="200" height="44" rx="22" fill="#241809" stroke="#5c4218"/>
+    <circle cx="26" cy="22" r="7" fill="#f59e0b"/>
+    <text x="46" y="29" fill="#fde9c4" font-size="16" font-weight="600">v0.3.1 · OpenCL</text>
+  </g>
+</svg>
